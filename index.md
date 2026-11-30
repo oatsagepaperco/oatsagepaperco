@@ -41,4 +41,4 @@ You may revoke the Application's access at any time directly from
 Pinterest Settings, Security and logins, Apps. Upon revocation, all
 locally stored OAuth tokens are permanently deleted within 24 hours.
 For any privacy or data deletion requests, contact us at:
-YOUR_SUPPORT_EMAIL
+oatsagepaperco@gmail.com
