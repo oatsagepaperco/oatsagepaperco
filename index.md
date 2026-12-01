@@ -1,3 +1,5 @@
+Official Store: [https://www.etsy.com/shop/OatSagePaperCo](https://www.etsy.com/shop/OatSagePaperCo)
+
 # Privacy Policy - OatSagePaperCo Internal Publishing Tool
 
 Last Updated: November 30, 2026
